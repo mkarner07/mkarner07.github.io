@@ -42,57 +42,6 @@ It is not about turning everyone into an AI expert. It is about showing people w
 
 That is what I want to explore in this article.
 
-...
-
-## Access
-
-Give people safe and easy access to capable AI tools. This is what many organizations already do. Bigger comapnies usually govern what AI can be used by employees. For my current organization, for example, it is Microsoft Copilot. Other AI tools are shut out from use to keep sure that no confidential information wanders off by a not so careful employee.
-
-And yes that can become a problem. There are dozens examples on when an employee used critical information within a chat and information got publicly available.
-
-So yes governance is a good thing. However, it is a fine line between keeping confidential information within an organization and limiting the true potential.
-
-In my opinion it is important that there is governance and simultaneously clear information on (i) why that governance exists, but also on (ii) what is possible within the governance (beyond a simple use of chat).
-
-## Understanding
-
-Show what AI can and cannot do.
-
-For people who are not interested in AI privately, it can be hard to grasp the capabilities of AI. Therefore, it is a good practice to show them the capabilities of AI in a context they already understand. In my experience this works well. Show them how they can integrate AI in the existing workflows and how they can safe time.
-
-After a "click-moment" many privious non-AI users overshoot and try to apply AI on everything. Therefore, it is also important to provide them also with information on what AI cannot (yet) do and what you shouldn't do with AI. I think you don't have to send very employee of an organization to a multi-day seminar on AI, but a basic AI literacy is important to bring AI to the people in an organization.
-
-## Experimentation
-
-Let people discover use cases in their own work.
-
-This is where I think you need AI power users in larger organizations. People who are genuinly interested in the AI topic and are willing to (i) dive deeper into the topic and (ii) also serve as knowledge-transfering agent within the departments.
-
-They should get more AI tools / capabilities than the average user and should be encouraged to experiment.
-
-This has to effects:
-- learning and improving AI literacy
-- creating solutions for the departments that show the average user what is possible with the technology and therefore gain more (and broader) interest in the topic.
-
-## Integration and Transformation
-
-Move from prompts to flows, agents, data and actual processes.
-
-This can actually be the (automatic) result of the experimation phase. If AI power users have access to the apropriate tools, they will move organically towards a deeper integration of AI - at least in my experience.
-
-What are saved prompts at the beginning become simple agents with a predefined ruleset and turn to more capable agents with their knowledge-bases, connections and own workflows.
-
-This is also when the transformation happens. Usage of AI moves from simply making existing tasks 10% faster to redesigning work completely
-
-## What we did to to bring AI to the people
-
-In my organization we decided to define AI power users and train them on how to use AI and especially how to use the AI tools available (within our limited corporate AI stack).
-
-For every department 1-2 people were nominated to join the AI peer program.
-
-For now we hosted one event with them already and it was quite a success. They were interested not just in the AI tools themselves, but also in surrounding tools like workflow-automation tools that can be integrated with AI.
-
-
 ## Access
 
 Give people safe and easy access to capable AI tools.
