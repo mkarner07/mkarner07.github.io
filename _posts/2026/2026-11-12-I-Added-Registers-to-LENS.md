@@ -37,7 +37,7 @@ Not really. Information gets added, but very seldom updated. These pages aren't 
 
 I discussed this with my note-curating agent, and we (it really was a joint effort) came up with a new type: Registers.
 
-| ![image](/assets/images/LENS/LENS_Visualization_2.png) |
+| ![image](/assets/images/LENS/LENS_Visualization_3.png) |
 |:--:|
 | *LENS document hierarchy including Registers. Visualization by the author.* |
 
